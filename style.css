@@ -1,0 +1,54 @@
+/* ── Reset & base ── */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: sans-serif;
+  background-color: #f0f0f0;
+}
+
+/* ── Container: centered horizontally with top spacing ── */
+.container {
+  width: fit-content;       /* shrink-wrap around children   */
+  margin: 80px auto;        /* top spacing + horizontal center */
+  text-align: center;
+}
+
+/* ── Heading ── */
+h1 {
+  font-size: 2rem;
+  margin-bottom: 24px;
+  color: #222;
+}
+
+/* ── Color box ── */
+#color-box {
+  width: 200px;
+  height: 200px;
+  background-color: #3498db;   /* default starting color */
+  border-radius: 8px;
+  margin: 0 auto 24px;         /* centered + gap below   */
+  transition: background-color 0.4s ease;  /* smooth color change */
+}
+
+/* ── Button ── */
+#change-color-btn {
+  padding: 12px 28px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  background-color: #222;
+  color: #fff;
+  cursor: pointer;
+}
+
+#change-color-btn:hover {
+  background-color: #444;
+}
+
+#change-color-btn:active {
+  transform: scale(0.97);
+}
